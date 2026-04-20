@@ -1,0 +1,61 @@
+﻿@model List<EquinoxBE.Dto.SaleDetailRequest>
+@{
+    ViewData["Title"] = "Carrito de Compra";
+    var customers = ViewBag.Customers as List<EquinoxBE.Dto.CustomerResponse>;
+    var total = 10;
+}
+
+<h2 class="my-4">Carrito de Compra</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-warning">El carrito está vacío. <a asp-action="ViewProducts">Agregar productos</a></div>
+}
+else
+{
+    <table class="table table-bordered table-hover shadow-sm">
+        <thead class="table-light">
+            <tr>
+                <th>Producto</th>
+                <th>Cantidad</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.ProductId</td>
+                    <td>@item.Quantity</td>
+                </tr>
+            }
+        </tbody>
+        <tfoot>
+            <tr class="table-secondary">
+                <td colspan="3" class="text-end"><strong>Total:</strong></td>
+                <td><strong>@total.ToString("C")</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <form asp-action="SaveCustomerAndUser" method="post" class="mb-4">
+        <div class="mb-3">
+            <label class="form-label">Seleccione Cliente</label>
+            <select name="customerId" class="form-select" required>
+                <option value="">-- Seleccione --</option>
+                @foreach (var c in customers)
+                {
+                    <option value="@c.Id">@c.FullName</option>
+                }
+            </select>
+        </div>
+
+        <input type="hidden" name="userId" value="1" /> @* puedes hacer dinámico si usas login *@
+
+        <button type="submit" class="btn btn-success">Guardar Cliente</button>
+    </form>
+
+    <form asp-action="CreateSale" method="post">
+        <button type="submit" class="btn btn-primary">Confirmar Venta</button>
+        <a asp-action="ViewProducts" class="btn btn-outline-secondary ms-2">Seguir comprando</a>
+    </form>
+}

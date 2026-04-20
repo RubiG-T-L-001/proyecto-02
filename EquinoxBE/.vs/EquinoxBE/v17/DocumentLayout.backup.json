@@ -1,0 +1,694 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\mappers\\salemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\mappers\\salemapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\mappers\\saledetailmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\mappers\\saledetailmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\mappers\\productmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\mappers\\productmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\mappers\\customermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\mappers\\customermapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\mappers\\categorymapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\mappers\\categorymapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\mappers\\brandmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\mappers\\brandmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\saleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\saleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\salerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\salerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\saledetailresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\saledetailresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\saledetailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\saledetailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\productresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\productresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\productrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\productrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\customerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\customerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\customerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\customerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\categoryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\categoryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\categoryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\categoryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\brandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\brandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\dto\\brandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\dto\\brandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\controllers\\brandcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\entities\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\entities\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\entities\\saledetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\entities\\saledetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\interfaces\\ibrandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\interfaces\\ibrandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\entities\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\entities\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\entities\\accountuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\entities\\accountuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\services\\brandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\services\\brandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\equinoxbe.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\equinoxbe.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\controllers\\salecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\controllers\\salecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\script.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|c:\\users\\jack\\documents\\basura\\equinoxbe\\equinoxbe\\equinoxbe.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{C0F80E42-8434-4E42-B0B4-98D5BFB4A5BF}|EquinoxBE\\EquinoxBE.csproj|solutionrelative:equinoxbe\\equinoxbe.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 148,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SaleDetailRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\SaleDetailRequest.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\SaleDetailRequest.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\SaleDetailRequest.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\SaleDetailRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:16:36.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SaleDetailResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\SaleDetailResponse.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\SaleDetailResponse.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\SaleDetailResponse.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\SaleDetailResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:16:48.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SaleRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\SaleRequest.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\SaleRequest.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\SaleRequest.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\SaleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:17:33.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SaleResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\SaleResponse.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\SaleResponse.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\SaleResponse.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\SaleResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:17:10.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BrandMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\BrandMapper.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Mappers\\BrandMapper.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\BrandMapper.cs",
+              "RelativeToolTip": "EquinoxBE\\Mappers\\BrandMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T03:58:13.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoryMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\CategoryMapper.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Mappers\\CategoryMapper.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\CategoryMapper.cs",
+              "RelativeToolTip": "EquinoxBE\\Mappers\\CategoryMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:30:01.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\CustomerMapper.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Mappers\\CustomerMapper.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\CustomerMapper.cs",
+              "RelativeToolTip": "EquinoxBE\\Mappers\\CustomerMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:31:40.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\ProductMapper.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Mappers\\ProductMapper.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\ProductMapper.cs",
+              "RelativeToolTip": "EquinoxBE\\Mappers\\ProductMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:32:40.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SaleDetailMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\SaleDetailMapper.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Mappers\\SaleDetailMapper.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\SaleDetailMapper.cs",
+              "RelativeToolTip": "EquinoxBE\\Mappers\\SaleDetailMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T05:01:16.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SaleMapper.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\SaleMapper.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Mappers\\SaleMapper.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Mappers\\SaleMapper.cs",
+              "RelativeToolTip": "EquinoxBE\\Mappers\\SaleMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T05:03:58.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\ProductResponse.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\ProductResponse.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\ProductResponse.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\ProductResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:16:09.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\ProductRequest.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\ProductRequest.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\ProductRequest.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\ProductRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:15:55.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\CustomerResponse.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\CustomerResponse.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\CustomerResponse.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\CustomerResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:15:42.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomerRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\CustomerRequest.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\CustomerRequest.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\CustomerRequest.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\CustomerRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:15:29.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\CategoryResponse.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\CategoryResponse.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\CategoryResponse.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\CategoryResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:15:05.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CategoryRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\CategoryRequest.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\CategoryRequest.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\CategoryRequest.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\CategoryRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:14:54.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BrandResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\BrandResponse.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\BrandResponse.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\BrandResponse.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\BrandResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T03:57:43.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BrandRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\BrandRequest.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Dto\\BrandRequest.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Dto\\BrandRequest.cs",
+              "RelativeToolTip": "EquinoxBE\\Dto\\BrandRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T03:57:29.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BrandController.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Controllers\\BrandController.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Controllers\\BrandController.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Controllers\\BrandController.cs",
+              "RelativeToolTip": "EquinoxBE\\Controllers\\BrandController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T01:37:22.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\Sale.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Entities\\Sale.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\Sale.cs",
+              "RelativeToolTip": "EquinoxBE\\Entities\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:05:56.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SaleDetail.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\SaleDetail.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Entities\\SaleDetail.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\SaleDetail.cs",
+              "RelativeToolTip": "EquinoxBE\\Entities\\SaleDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:06:16.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "EquinoxBE\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:51:37.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IBrandService.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Interfaces\\IBrandService.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Interfaces\\IBrandService.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Interfaces\\IBrandService.cs",
+              "RelativeToolTip": "EquinoxBE\\Interfaces\\IBrandService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T03:50:50.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "EquinoxBE\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T00:11:59.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\Product.cs",
+              "RelativeToolTip": "EquinoxBE\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:05:33.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Services\\CategoryService.cs",
+              "RelativeToolTip": "EquinoxBE\\Services\\CategoryService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAkwBsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:28:15.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "EquinoxBE\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:28:09.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Entities\\Customer.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\Customer.cs",
+              "RelativeToolTip": "EquinoxBE\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:05:26.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\Category.cs",
+              "RelativeToolTip": "EquinoxBE\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:05:03.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AccountUser.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\AccountUser.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Entities\\AccountUser.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\AccountUser.cs",
+              "RelativeToolTip": "EquinoxBE\\Entities\\AccountUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T04:07:11.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\Brand.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Entities\\Brand.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Entities\\Brand.cs",
+              "RelativeToolTip": "EquinoxBE\\Entities\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T03:56:31.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "EquinoxBE\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T03:50:48.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\appsettings.json",
+              "RelativeDocumentMoniker": "EquinoxBE\\appsettings.json",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\appsettings.json",
+              "RelativeToolTip": "EquinoxBE\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-08T03:50:40.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SaleController.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Controllers\\SaleController.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Controllers\\SaleController.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Controllers\\SaleController.cs",
+              "RelativeToolTip": "EquinoxBE\\Controllers\\SaleController.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAowCgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T03:11:10.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BrandService.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Services\\BrandService.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Services\\BrandService.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Services\\BrandService.cs",
+              "RelativeToolTip": "EquinoxBE\\Services\\BrandService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T03:16:19.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "EquinoxBE\\Interfaces\\IProductService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T03:33:15.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "script.sql",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\script.sql",
+              "RelativeDocumentMoniker": "EquinoxBE\\script.sql",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\script.sql",
+              "RelativeToolTip": "EquinoxBE\\script.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-27T17:50:46.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EquinoxBE.csproj",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\EquinoxBE.csproj",
+              "RelativeDocumentMoniker": "EquinoxBE\\EquinoxBE.csproj",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\EquinoxBE.csproj",
+              "RelativeToolTip": "EquinoxBE\\EquinoxBE.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-27T17:03:44.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EquinoxBE\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EquinoxBE\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T00:12:00.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EquinoxBE.http",
+              "DocumentMoniker": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\EquinoxBE.http",
+              "RelativeDocumentMoniker": "EquinoxBE\\EquinoxBE.http",
+              "ToolTip": "C:\\Users\\Jack\\Documents\\basura\\EquinoxBE\\EquinoxBE\\EquinoxBE.http",
+              "RelativeToolTip": "EquinoxBE\\EquinoxBE.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-04-27T17:19:20.688Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

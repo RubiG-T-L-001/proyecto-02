@@ -1,0 +1,63 @@
+﻿@model IEnumerable<EquinoxBE.Dto.SaleResponse>
+
+@{
+    ViewData["Title"] = "Ventas";
+}
+
+<h1 class="mb-4">Lista de Ventas</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-outline-primary">Registrar Nueva Venta</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Fecha de Venta</th>
+            <th>Monto Total</th>
+            <th>Estado</th>
+            <th>Cliente</th>
+            <th>Detalle de Productos</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.SaleDate?.ToString("dd/MM/yyyy")</td>
+                <td>@item.TotalAmount.ToString("C")</td>
+                <td>@item.Status</td>
+                <td>@item.Customer?.FullName</td>
+                <td>
+                    <table class="table table-sm table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Producto</th>
+                                <th>Cantidad</th>
+                                <th>Precio Unitario</th>
+                                <th>Subtotal</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var detail in item.SaleDetails)
+                            {
+                                <tr>
+                                    <td>@detail.Product?.Name</td>
+                                    <td>@detail.Quantity</td>
+                                    <td>@detail.UnitPrice.ToString("C")</td>
+                                    <td>@detail.Subtotal?.ToString("C")</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </td>
+                <td>
+                    @Html.ActionLink("Eliminar", "Delete",null, new { id = item.Id }, new { @class = "btn btn-danger" })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
